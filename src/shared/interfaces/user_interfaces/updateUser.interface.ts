@@ -3,7 +3,7 @@ export interface IUpdateUserProfile{
     email?: string;
     phone?: string;
     description?: string;
-    city?: string;
+    city?: string[];
     profilePicture?: string;
     specialties?: string[];
 }

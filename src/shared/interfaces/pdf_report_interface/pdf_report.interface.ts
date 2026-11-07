@@ -30,7 +30,7 @@ export interface IPDFReport {
     name: string;
     email: string;
     specialties: string[];
-    city: string;
+    city: string[];
     phone: string;
   };
 

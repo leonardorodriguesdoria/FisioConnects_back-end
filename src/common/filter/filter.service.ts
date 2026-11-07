@@ -23,7 +23,7 @@ function likePattern(term: string): string {
 }
 
 const NAME = normalizeColumn('account.name');
-const CITY = normalizeColumn('professional.city');
+const CITY = normalizeColumn(`array_to_string(professional.city, ' ')`);
 const SPECIALTIES = normalizeColumn(`array_to_string(professional.specialties, ' ')`);
 
 @Injectable()

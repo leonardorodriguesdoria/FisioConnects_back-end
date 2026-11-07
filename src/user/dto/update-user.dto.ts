@@ -27,11 +27,12 @@ export class UpdateUserDto {
     @MaxLength(500)
     description?: string;
 
-    @ApiPropertyOptional({ description: '[Apenas profissionais] Cidade de atendimento', maxLength: 50, example: 'Campinas' })
+    @ApiPropertyOptional({ description: '[Apenas profissionais] Cidades de atendimento', type: [String], example: ['Campinas', 'Valinhos'] })
     @IsOptional()
-    @IsString()
-    @MaxLength(50)
-    city?:string;
+    @IsArray()
+    @IsString({ each: true })
+    @MaxLength(50, { each: true })
+    city?: string[];
 
     //A foto é enviada como arquivo no campo "image" (multipart), não por este campo
     @ApiHideProperty()

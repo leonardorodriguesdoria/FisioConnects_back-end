@@ -14,8 +14,8 @@ export class ProfessionalPublicProfileDto {
     @ApiProperty({ type: [String], example: ['Ortopedia', 'Fisioterapia esportiva'] })
     specialties!: string[];
 
-    @ApiProperty({ example: 'São Paulo' })
-    city!: string;
+    @ApiProperty({ type: [String], example: ['São Paulo', 'Campinas'] })
+    city!: string[];
 
     @ApiProperty({ example: '+5511999999999' })
     phone!: string;

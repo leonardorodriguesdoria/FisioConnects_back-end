@@ -101,7 +101,7 @@ export class PdfReportService {
           name: professional.user.name,
           email: professional.user.email,
           specialties: professional.specialties ?? [],
-          city: professional.city,
+          city: professional.city ?? [],
           phone: professional.phone,
         },
         medicalRecords: medicalRecords.map((record) => ({
@@ -209,7 +209,7 @@ export class PdfReportService {
           ['Nome', data.professional.name],
           ['E-mail', data.professional.email],
           ['Telefone', data.professional.phone],
-          ['Cidade', data.professional.city],
+          [data.professional.city.length > 1 ? 'Cidades de atendimento' : 'Cidade de atendimento', data.professional.city.join(', ')],
           ['Especialidades', data.professional.specialties.join(', ')],
         ]),
 

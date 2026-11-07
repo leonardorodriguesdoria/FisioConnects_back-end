@@ -16,8 +16,8 @@ export class FavoriteProfessionalDto {
     @ApiProperty({ type: [String], example: ['Ortopedia', 'Fisioterapia esportiva'] })
     specialties!: string[];
 
-    @ApiProperty({ example: 'São Paulo' })
-    city!: string;
+    @ApiProperty({ type: [String], example: ['São Paulo', 'Campinas'] })
+    city!: string[];
 }
 
 export class FavoriteResponseDto {

@@ -39,10 +39,11 @@ export class CreateProfessionalDto {
     )
     password!: string;
 
-    @ApiProperty({ description: 'Cidade de atendimento', example: 'São Paulo' })
-    @IsString()
-    @IsNotEmpty()
-    city!: string;
+    @ApiProperty({ description: 'Cidades de atendimento', type: [String], example: ['São Paulo', 'Campinas'] })
+    @IsArray()
+    @ArrayNotEmpty()
+    @IsString({ each: true })
+    city!: string[];
 
     //A foto é enviada como arquivo no campo "image" (multipart), não por este campo
     @ApiHideProperty()
@@ -56,6 +57,7 @@ export class CreateProfessionalDto {
     })
     @IsArray()
     @ArrayNotEmpty()
+    @IsString({ each: true })
     specialties!: string[];
 
     @ApiProperty({ description: 'Apresentação exibida no perfil público', example: 'Fisioterapeuta com 10 anos de experiência em reabilitação esportiva.' })

@@ -22,8 +22,8 @@ export class Professional {
     @Column("text", { array: true })
     specialties!: string[];
 
-    @Column({ nullable: false })
-    city!: string;
+    @Column("text",{ array: true,nullable: false })
+    city!: string[];
 
     @OneToOne(() => User, user => user.professional, { onDelete: 'CASCADE' })
     @JoinColumn()
