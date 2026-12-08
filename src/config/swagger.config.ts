@@ -5,7 +5,7 @@ import { BEARER_AUTH, COOKIE_AUTH } from 'src/common/swagger/api-docs.decorators
 export const SWAGGER_PATH = 'docs';
 
 const DESCRIPTION = `
-API do **FisioConnects (+Physio)**: plataforma que conecta pacientes a fisioterapeutas e oferece aos profissionais
+API do **FisioConnects**: plataforma que conecta pacientes a fisioterapeutas e oferece aos profissionais
 a gestão dos seus pacientes clínicos, prontuários, evoluções de quadro e relatórios em PDF.
 
 ## Perfis de usuário

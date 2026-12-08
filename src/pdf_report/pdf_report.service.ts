@@ -28,7 +28,7 @@ const printer = new PdfPrinter({
   },
 });
 
-const LOGO_PATH = join(process.cwd(), 'public', 'Logo +Physio_ Cuidado que transforma.png');
+const LOGO_PATH = join(process.cwd(), 'public', 'Logo FisioConnnects_ Cuidado que Transforma.png');
 
 const COLORS = {
   primary: '#6558B8',
@@ -140,7 +140,7 @@ export class PdfReportService {
         title: `Relatório clínico - ${data.patient.name}`,
         subject: 'Relatório de paciente',
         author: data.professional.name,
-        creator: '+Physio',
+        creator: 'FisioConnects',
       },
 
       pageSize: 'A4',
@@ -167,7 +167,7 @@ export class PdfReportService {
           ? null
           : {
               columns: [
-                { text: '+Physio | Relatório clínico', fontSize: 8, color: COLORS.muted },
+                { text: 'FisioConnects | Relatório clínico', fontSize: 8, color: COLORS.muted },
                 { text: data.patient.name, alignment: 'right', fontSize: 8, color: COLORS.muted },
               ],
               margin: [40, 22, 40, 0],
@@ -242,7 +242,7 @@ export class PdfReportService {
           {
             stack: [
               { text: 'RELATÓRIO CLÍNICO DO PACIENTE', style: 'reportTitle' },
-              { text: '+Physio • Cuidado que transforma', style: 'reportSubtitle' },
+              { text: 'FisioConnects • Cuidado que transforma', style: 'reportSubtitle' },
               { text: `Paciente: ${data.patient.name}   |   Profissional: ${data.professional.name}`, style: 'reportSubtitle', margin: [0, 8, 0, 0] },
             ],
             margin: [8, 8, 0, 0],
